@@ -11,7 +11,7 @@ const Nav = () => {
   let {input, setInput,cate,setCate,showCart,setShowCart} = useContext(dataContext)
 
   useEffect(()=>{
-   let newlist = foodItems.filter((item)=>item.foodCategory.includes(input)||item.foodName.toLowerCase().includes(input))
+   let newlist = foodItems.filter((item)=>item.foodCategory.includes(input)||item.foodName.toLowerCase().includes(input)||item.foodName.toUpperCase().includes(input))
    setCate(newlist)
   },[input])
 
